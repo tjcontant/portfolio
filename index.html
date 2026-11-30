@@ -17,7 +17,7 @@
 	</script>
 </head>
 
-<body>
+<body class="home">
 	<header>
 		<div class="header-top">
 			<div id="title">Tristan Contant</div>
@@ -33,10 +33,10 @@
 			find details about my professional journey as well as fun glimpses into my personal life and interests.</p>
 	</section>
 	<section id="cv-section">
-		<a href="cv/CV.pdf" target="_blank" rel="noopener noreferrer" class="cv-box">
+		<a href="cv/contant_cv_20261130.pdf" target="_blank" rel="noopener noreferrer" class="cv-box">
 			View My CV
 		</a>
-		<div class="cv-updated">Last updated: June 2024.</div>
+		<div class="cv-updated">Last updated: November 2026.</div>
 	</section>
 	<section>
 		<h3>Education</h3>
@@ -44,6 +44,21 @@
 			<li>Colorado State Univeristy, PhD in Statistics (2025-)</li>
 			<li>Colorado State Univeristy, MS in Statistics (2023-2025)</li>
 			<li>Calvin Univeristy, BS in Statistics and Biology, Honors (2019-2023)</li>
+		</ul>
+	</section>
+	<section id="projects-section">
+		<h3>Projects</h3>
+		<ul class="project-list">
+			<li>
+				<a href="https://arxiv.org/abs/2603.04697" target="_blank" rel="noopener noreferrer">A Multi-Fidelity Tensor Emulator for Spatiotemporal Outputs: Emulation of Arctic Sea-Ice Dynamics</a>
+				<div class="project-meta">Contant, Guan, Wilson, Turner, and Sulsky &middot; arXiv:2603.04697</div>
+				<p class="project-blurb">A multi-fidelity emulator for E3SM's Arctic sea ice model. It uses many cheap low-resolution runs to predict scarce high-resolution runs, combining Tucker tensor decomposition with Gaussian processes, and outperformed six alternatives, including a multi-fidelity neural network.</p>
+			</li>
+			<li>
+				<a href="#">Emulation and Calibration of Spatial Boundaries via Elastic Shape Analysis</a>
+				<div class="project-meta">Contant &middot; In preparation</div>
+				<p class="project-blurb">ELSA emulates and calibrates simulators whose output is a boundary, such as a sea ice edge or wildfire perimeter, using elastic shape analysis to capture location, size, and shape together. It gives sharper, well-calibrated posteriors than image- and ray-based methods on synthetic, laboratory, and satellite data.</p>
+			</li>
 		</ul>
 	</section>
 	<footer>
