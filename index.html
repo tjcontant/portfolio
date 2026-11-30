@@ -52,12 +52,12 @@
 			<li>
 				<a href="https://arxiv.org/abs/2603.04697" target="_blank" rel="noopener noreferrer">A Multi-Fidelity Tensor Emulator for Spatiotemporal Outputs: Emulation of Arctic Sea-Ice Dynamics</a>
 				<div class="project-meta">Contant, Guan, Wilson, Turner, and Sulsky &middot; arXiv:2603.04697</div>
-				<p class="project-blurb">A multi-fidelity emulator for E3SM's Arctic sea ice model. It uses many cheap low-resolution runs to predict scarce high-resolution runs, combining Tucker tensor decomposition with Gaussian processes, and outperformed six alternatives, including a multi-fidelity neural network.</p>
+				<p class="project-blurb">Climate models can take days to run on a supercomputer, which limits how many questions scientists can ask of them. This project builds a fast statistical stand-in for the Arctic sea ice in one such model. Each simulation produces sea ice values across the Arctic over many months, which the model stores as a tensor and condenses to its main patterns. Learning from a mix of quick, coarse simulations and slow, detailed ones, it predicts how sea ice grows and retreats in seconds, along with how confident it is in each prediction.</p>
 			</li>
 			<li>
 				<a href="#">Emulation and Calibration of Spatial Boundaries via Elastic Shape Analysis</a>
 				<div class="project-meta">Contant &middot; In preparation</div>
-				<p class="project-blurb">ELSA emulates and calibrates simulators whose output is a boundary, such as a sea ice edge or wildfire perimeter, using elastic shape analysis to capture location, size, and shape together. It gives sharper, well-calibrated posteriors than image- and ray-based methods on synthetic, laboratory, and satellite data.</p>
+				<p class="project-blurb">Many simulations predict an outline: the edge of the sea ice, the perimeter of a wildfire, the reach of a flood. This project builds a fast stand-in for these simulators that treats each outline as a shape, keeping track of where it sits, how big it is, and its form. It then works backward from real observations, such as satellite images, to find the simulator settings that best explain what we see.</p>
 			</li>
 		</ul>
 	</section>
