@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <title>Cranberry Sauce – Contant Cookbook</title>
@@ -9,8 +9,8 @@
   <script>
     (function () {
       try {
-        if (localStorage.getItem('cookbook-theme') === 'dark') {
-          document.documentElement.setAttribute('data-theme', 'dark');
+        if (localStorage.getItem('cookbook-theme') === 'light') {
+          document.documentElement.setAttribute('data-theme', 'light');
         }
       } catch (e) {}
     })();
@@ -20,7 +20,7 @@
   <header>
     <div class="header-top">
       <div id="title">Contant Cookbook</div>
-      <button type="button" id="darkModeToggle" class="theme-toggle" aria-label="Switch to dark mode">Dark</button>
+      <button type="button" id="darkModeToggle" class="theme-toggle" aria-label="Switch to light mode">Light</button>
     </div>
     <ul class="horizontal-list" id="nav-bar">
       <li><a href="../index.html">Home</a></li>

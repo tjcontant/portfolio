@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en" dir="ltr" data-theme="dark">
 
 <head>
 	<meta charset="utf-8">
@@ -9,8 +9,8 @@
 	<script>
 		(function () {
 			try {
-				if (localStorage.getItem('cookbook-theme') === 'dark') {
-					document.documentElement.setAttribute('data-theme', 'dark');
+				if (localStorage.getItem('cookbook-theme') === 'light') {
+					document.documentElement.setAttribute('data-theme', 'light');
 				}
 			} catch (e) {}
 		})();
@@ -21,7 +21,7 @@
 	<header>
 		<div class="header-top">
 			<div id="title">Tristan Contant</div>
-			<button type="button" id="darkModeToggle" class="theme-toggle" aria-label="Switch to dark mode">Dark</button>
+			<button type="button" id="darkModeToggle" class="theme-toggle" aria-label="Switch to light mode">Light</button>
 		</div>
 		<ul class="horizontal-list" id="nav-bar">
 			<li><a href="index.html">Home</a></li>
@@ -29,7 +29,7 @@
 		</ul>
 	</header>
 	<section>
-		<p>Hi there! My name is Tristan and I am a Statistics PhD student at Colorado State Univeristy. Here, you'll
+		<p>Hi there! My name is Tristan and I am a Statistics PhD student at Colorado State University. Here, you'll
 			find details about my professional journey as well as fun glimpses into my personal life and interests.</p>
 	</section>
 	<section id="cv-section">
@@ -51,9 +51,9 @@
 	<section>
 		<h3>Education</h3>
 		<ul>
-			<li>Colorado State Univeristy, PhD in Statistics (2025-)</li>
-			<li>Colorado State Univeristy, MS in Statistics (2023-2025)</li>
-			<li>Calvin Univeristy, BS in Statistics and Biology, Honors (2019-2023)</li>
+			<li>Colorado State University, PhD in Statistics (2025-)</li>
+			<li>Colorado State University, MS in Statistics (2023-2025)</li>
+			<li>Calvin University, BS in Statistics and Biology, Honors (2019-2023)</li>
 		</ul>
 	</section>
 	<section id="projects-section">
@@ -61,7 +61,7 @@
 		<ul class="project-list">
 			<li>
 				<a href="https://arxiv.org/abs/2603.04697" target="_blank" rel="noopener noreferrer">A Multi-Fidelity Tensor Emulator for Spatiotemporal Outputs: Emulation of Arctic Sea-Ice Dynamics</a>
-				<div class="project-meta">Contant, Guan, Wilson, Turner, and Sulsky &middot; arXiv:2603.04697</div>
+				<div class="project-meta">Contant, Guan, Wilson, Turner, and Sulsky &middot; arXiv:2603.04697 &middot; <a href="https://github.com/tjcontant/mf_tensor" target="_blank" rel="noopener noreferrer">Code</a></div>
 				<p class="project-blurb">Climate models can take days to run on a supercomputer, which limits how many questions scientists can ask of them. This project builds a fast statistical stand-in for the Arctic sea ice in one such model. Each simulation produces sea ice values across the Arctic over many months, which the model stores as a tensor and condenses to its main patterns. Learning from a mix of quick, coarse simulations and slow, detailed ones, it predicts how sea ice grows and retreats in seconds, along with how confident it is in each prediction.</p>
 			</li>
 			<li>

@@ -1,7 +1,8 @@
-// Dark mode toggle for cookbook pages. Pairs with the inline bootstrap
-// script in each page's <head>, which sets data-theme="dark" on <html>
-// before first paint (to avoid a flash of the wrong theme) based on the
-// same 'cookbook-theme' localStorage key this file reads and writes.
+// Dark mode toggle for every page. Dark is the default: each page's <html>
+// starts with data-theme="dark", and the inline bootstrap script in its <head>
+// switches to light before first paint (to avoid a flash of the wrong theme)
+// if the visitor chose light, using the same 'cookbook-theme' localStorage key
+// this file writes.
 document.addEventListener('DOMContentLoaded', function () {
   const toggle = document.getElementById('darkModeToggle');
   if (!toggle) return;
